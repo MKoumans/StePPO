@@ -7,12 +7,10 @@ Milan Koumans¹, Nicola Pezzotti² and Tristan S.W. Stevens¹
 ¹ Signal Processing Systems, Eindhoven University of Technology, Eindhoven<br>
 ² SCAN, ASML, Veldhoven
 
-[![arXiv](https://img.shields.io/badge/arXiv-2611.34499-b31b1b.svg)](https://arxiv.org/abs/2611.34499)
+<!-- [![Paper](https://img.shields.io/badge/paper-ICASSP%202027-b31b1b.svg)](#citation) -->
 [![JAX](https://img.shields.io/badge/JAX-Flax%20NNX-blue.svg)](https://github.com/jax-ml/jax)
 
 Reference implementation for the paper, in JAX/Flax NNX.
-
-**Preprint:** [arXiv:2611.34499](https://arxiv.org/abs/2611.34499) (under review, IEEE OJSP / ICASSP 2027 track)
 
 ---
 
@@ -167,22 +165,18 @@ tests/            # pytest suite
 docs/             # This documentation
 ```
 
-## Citation
-
-If you use this code, please cite the preprint:
+<!-- ## Citation
 
 ```bibtex
-@misc{koumans2026steppo,
-  title         = {StePPO: Adaptive Step-Size Control for Initial-Value Problems
-                   Using Proximal Policy Optimisation},
-  author        = {Koumans, Milan and Pezzotti, Nicola and Stevens, Tristan S. W.},
-  year          = {2026},
-  eprint        = {2611.34499},
-  archivePrefix = {arXiv},
-  primaryClass  = {physics.comp-ph},
-  url           = {https://arxiv.org/abs/2611.34499}
+@inproceedings{koumans2027steppo,
+  title     = {StePPO: Adaptive Step-Size Control for Initial-Value Problems
+               Using PPO},
+  author    = {Koumans, Milan and Pezzotti, Nicola and Stevens, Tristan S. W.},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal
+               Processing (ICASSP)},
+  year      = {2027}
 }
-```
+``` -->
 
 ## References
 
